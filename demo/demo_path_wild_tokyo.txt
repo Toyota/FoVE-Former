@@ -1,0 +1,12 @@
+./data/SimFoVEDS/FoVE_wild_demo/tokyo/akasaka-hills-1.jpg ./data/SimFoVEDS/FoVE_wild_demo/tokyo/akasaka-hills-2.jpg
+./data/SimFoVEDS/FoVE_wild_demo/tokyo/akasaka-hills-5.jpg ./data/SimFoVEDS/FoVE_wild_demo/tokyo/akasaka-hills-4.jpg
+./data/SimFoVEDS/FoVE_wild_demo/tokyo/mitsukoshi-1-1.jpg ./data/SimFoVEDS/FoVE_wild_demo/tokyo/mitsukoshi-1-2.jpg
+./data/SimFoVEDS/FoVE_wild_demo/tokyo/mitsukoshi-2-1.jpg ./data/SimFoVEDS/FoVE_wild_demo/tokyo/mitsukoshi-2-2.jpg
+./data/SimFoVEDS/FoVE_wild_demo/tokyo/mitsukoshi-3-1.jpg ./data/SimFoVEDS/FoVE_wild_demo/tokyo/mitsukoshi-3-2.jpg
+./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-river-1.jpg ./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-river-2.jpg
+./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-st-2-1.jpg ./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-st-2-2.jpg
+./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-st-2-3.jpg ./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-st-2-4.jpg
+./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-st-2-3.jpg ./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-st-2-5.jpg
+./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-st-3-1.jpg ./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-st-3-2.jpg
+./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-st-3-2.jpg ./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-st-3-3.jpg
+./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-st-3-3.jpg ./data/SimFoVEDS/FoVE_wild_demo/tokyo/tokyo-st-3-5.jpg

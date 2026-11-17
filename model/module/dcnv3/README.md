@@ -1,0 +1,1 @@
+The code in this directory is based on the [InternImage](https://github.com/OpenGVLab/InternImage/tree/master) repository provided under the MIT license.

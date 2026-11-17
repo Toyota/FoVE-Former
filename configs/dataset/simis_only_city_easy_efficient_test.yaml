@@ -1,0 +1,24 @@
+datasets:
+    test: # key for dataset instance
+        name: [ UE4IS ]
+        path: [./data/SimFoVEDS ]
+        rgb_extension: [jpg]
+        depth_extension: [png]
+        warp_src: [./data/SimFoVEDS]
+        warp_ext: [npy]
+        # normalize_flow: [True]
+        split: [test.txt] # full or split_filename[ex) train.txt]
+        keep_folders: [[city_easy_jpg]] # city, factory, 
+        overlap_thr: [0.0]
+        context: []
+        cameras: [ [1,2,gt] ] # gt is VERY heavy so set `cameras: [[1,2]]` to fast load
+        labels: [pose] # To be efficient, information labels are reduced.
+        by_json: [True]
+        dataloader:
+            batch_size: 1
+            pin_memory: True
+            num_workers: 0
+        data_aug_mode: [null]
+        warping_mask_ext: [bin]
+        overlap_column: [raw_overlap_ratio] # raw_overlap_ratio or convex_overlap_ratio
+        augmentation_p: [0.1]

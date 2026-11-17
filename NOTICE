@@ -1,0 +1,52 @@
+FoVE-Former
+Copyright (c) 2024-2026 TOYOTA MOTOR CORPORATION. ALL RIGHTS RESERVED.
+
+This product is licensed under CC BY-NC 4.0 (see LICENSE), except for the
+third-party components listed below, which are distributed under their own
+license terms. Some of these components have been modified for use in this
+repository; their original copyright notices are retained.
+
+-------------------------------------------------------------------------------
+Component : Dataset loading and configuration utilities (incl. TRI-ML/vidar)
+Source    : Toyota Research Institute (https://github.com/TRI-ML/vidar)
+Copyright : Copyright (c) 2020-2023 Toyota Research Institute
+License   : CC BY-NC 4.0 (used with permission)
+Location  : datasets/
+Modified  : yes
+
+-------------------------------------------------------------------------------
+Component : RoMa
+Source    : https://github.com/Parskatt/RoMa
+Copyright : Copyright (c) 2023 Johan Edstedt
+License   : MIT License (model/roma/LICENSE)
+Location  : model/roma/, model/roma_setting.py, model/dinov2_encoder.py
+Modified  : yes
+
+-------------------------------------------------------------------------------
+Component : DINOv2
+Source    : https://github.com/facebookresearch/dinov2
+Copyright : Copyright (c) Meta Platforms, Inc. and affiliates
+License   : Apache License 2.0 (model/roma/roma/models/transformer/LICENSE)
+Location  : model/roma/roma/models/transformer/
+
+-------------------------------------------------------------------------------
+Component : DCNv3 (InternImage)
+Source    : https://github.com/OpenGVLab/InternImage
+Copyright : Copyright (c) 2022 OpenGVLab
+License   : MIT License (model/module/dcnv3/LICENSE)
+Location  : model/module/dcnv3/
+
+-------------------------------------------------------------------------------
+Component : Restormer
+Source    : https://github.com/swz30/Restormer
+Copyright : Copyright (c) 2022 Syed Waqas Zamir and contributors
+License   : MIT License (model/module/restormer/LICENSE.md)
+Location  : model/module/restormer/
+
+-------------------------------------------------------------------------------
+Component : Softmax Splatting
+Source    : https://github.com/sniklaus/softmax-splatting
+Copyright : Copyright (c) Adobe Inc.
+License   : Adobe Research License (model/module/softsplat/LICENSE.txt)
+            (non-commercial research purposes only)
+Location  : model/module/softsplat/
