@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Experiment tracking
+wandb/
+
+# Data, weights, and outputs (not distributed in this repository)
+data/
+pretrain_weight/
+result/
+result_test/
+evaluation/results/
+
+# DCNv3 build artifacts
+model/module/dcnv3/ops_dcnv3/build/
+model/module/dcnv3/ops_dcnv3/dist/
+model/module/dcnv3/ops_dcnv3/*.egg-info/
+
+# Released and third-party weights
+weights/

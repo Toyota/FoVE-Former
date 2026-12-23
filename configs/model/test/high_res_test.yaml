@@ -1,0 +1,6 @@
+model:
+  blending: True
+  completion: True
+  warp: "pixel" # [TPS, Local homography, Homography]
+  train_resolution: "high"
+  encoder_mode: "para_share"

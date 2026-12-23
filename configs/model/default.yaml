@@ -1,0 +1,28 @@
+lr:
+  encoder: "5e-6 / 8 * step_size"
+  align_decoder: "1e-4 / 8 * step_size"
+  blend_decoder: "3e-4 / 1 * step_size"
+  blend_refiner: "1e-4 / 1"
+model:
+  blending: False
+  refine: False
+  warp: "pixel" # [TPS, Local homography, Homography]
+  train_resolution: "high"
+  w_interm_loss: 1
+  w_completion_loss: 1
+  op_warp_prioritize: 1
+  encoder_mode: "para_share"
+  debug_gt_warp: False
+training:
+  end_epoch: 100
+  num_workers: 8
+  checkpoint_interval: 2000
+  image_save_interval: 500
+  num_samples: 2500000
+loss_config:
+  ce_weight: 0.01
+  local_dist: {1: 4, 2: 4, 4: 8, 8: 8}
+  local_largest_scale: 8
+  alpha: 0.5
+  c: 0.0001  # 1e-4
+# batch_debug: Debug setting for batch processing (e.g., to limit batch size for testing) 
